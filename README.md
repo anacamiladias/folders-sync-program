@@ -52,7 +52,7 @@ Implement a program that synchronizes two folders: source and replica.
 
 ## Installation
 1. Clone this repository;
-2. Navigate to the project folder:
+2. Inside the repo folder navigate to the project folder:
 
     ```
     cd src/FolderSyncProgram
@@ -68,7 +68,12 @@ Implement a program that synchronizes two folders: source and replica.
 
 Before running the program, make sure the source folder exists.
 
-To run the program you will need to be inside the FolderSyncProgram folder and define the arguments:
+To run the program you will need to be inside the FolderSyncProgram folder:
+
+```bash
+cd src/FolderSyncProgram
+```
+And define the arguments:
 
 1. The path for the source folder;
 2. The path for the replica folder;
@@ -79,7 +84,6 @@ Then, in the command-line you will write the arguments.
 Example:
 
 ```bash
-cd src/FolderSyncProgram
 dotnet run "C:\source" "C:\replica" 60 "C:\log.txt"
 ```
 
@@ -102,9 +106,12 @@ FolderTestTask/
 |   ├── DeleteContent.cs
 |   ├── FileContentComparer.cs
 |   ├── FolderSync.cs
+|   ├── FolderSyncProgram.csproj
 |   ├── Logger.cs
 |   ├── LoopHelper.cs
-|   ├── Program.cs
+|   └── Program.cs
+├── .gitignore
+├── FolderTestTask.sln
 └── README.md
 
 ```
